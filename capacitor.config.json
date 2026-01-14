@@ -1,0 +1,8 @@
+{
+  "appId": "com.tarihtebugun.app",
+  "appName": "Tarihte Bugün",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
